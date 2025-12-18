@@ -1,9 +1,8 @@
-import React from 'react';
 import { Outlet } from 'react-router-dom';
 
 const Home = () => {
   return (
-    <div>
+    <div className='container mx-auto'>
       <div>Home</div>
       <Outlet />
     </div>
