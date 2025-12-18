@@ -1,5 +1,12 @@
 # React + TypeScript + Vite
 
+## project
+1. react
+2. 路由: react-router-dom
+3. 网络请求: axios + react-query
+
+## Recommended IDE Setup
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
