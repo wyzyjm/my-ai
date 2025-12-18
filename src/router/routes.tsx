@@ -6,6 +6,7 @@ const Home = lazy(() => import('@/pages/Home'));
 const ErrorPage = lazy(() => import('@/pages/404'));
 const About = lazy(() => import('@/pages/About'));
 const Dashboard = lazy(() => import('@/pages/Dashboard'));
+const AI = lazy(() => import('@/pages/AI'));
 
 // 定义路由对象数组
 export const routes: RouteObject[] = [
@@ -26,7 +27,12 @@ export const routes: RouteObject[] = [
         path: 'dashboard',
         element: <Dashboard />,
       },
+      {
+        path: 'ai',
+        element: <AI />,
+      },
     ],
   },
+
 
 ];
